@@ -43,11 +43,13 @@ The implementation uses sequential ODE and FBA calculations without feedback. Me
 
 ## Repository structure
 The following files are required to run the model:
+```text
 project/
 │
 ├── model.ipynb              # Main computational notebook
 ├── M_capsulatus.xml         # GEM of Methylococcus capsulatus
 └── D_agitata.xml            # GEM of Dechloromonas agitata
+```
 
 The actual filenames may differ depending on the repository version.
 
@@ -71,14 +73,20 @@ Download or clone the repository and make sure that the main Jupyter Notebook an
 
 ### Step 2. Install dependencies
 Install the required Python packages:
+```text
 pip install numpy scipy pandas matplotlib cobra jupyter
+```
 
 ### Step 3. Launch Jupyter Notebook
 Navigate to the project directory and run:
+```text
 jupyter notebook
+```
 
 Alternatively, use JupyterLab:
+```text
 jupyter lab
+```
 
 ### Step 4. Run the model
 1. Open model.ipynb in Jupyter Notebook or JupyterLab.
